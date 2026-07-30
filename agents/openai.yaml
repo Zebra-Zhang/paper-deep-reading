@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Deep Reading"
+  short_description: "证据驱动地精读论文，重建思路并审查方法、实验与反证"
+  default_prompt: "使用 $paper-deep-reading 精读这篇论文，重建作者思路，解释方法与数学，并审查实验、脆弱假设和可复现性。"
