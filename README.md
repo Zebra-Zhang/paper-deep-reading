@@ -16,6 +16,7 @@
 - 找出论文最脆弱的假设并设计公平反例
 - 规划一周内可执行的最小复现实验
 - 从 limitation 和真实需求出发提出非增量 follow-up idea
+- 使用兼容 Codex/GitHub Markdown 的数学定界符，并在写盘后检查 UTF-8 与公式完整性
 
 ## 精读报告结构
 
@@ -128,15 +129,30 @@ paper-deep-reading/
 ├── SKILL.md
 ├── agents/
 │   └── openai.yaml
-└── references/
+├── references/
     ├── evidence-rules.md
+    ├── markdown-output.md
     └── report-schema.md
+└── scripts/
+    └── validate-markdown.py
 ```
 
 - `SKILL.md`：核心执行流程和质量门槛
 - `agents/openai.yaml`：Codex 技能菜单元数据
 - `references/evidence-rules.md`：证据、数学、实验、反证和复现规则
+- `references/markdown-output.md`：UTF-8、Markdown 数学格式和交付前检查规则
 - `references/report-schema.md`：固定的论文精读报告结构
+- `scripts/validate-markdown.py`：检测乱码、错误数学定界符和未闭合公式
+
+## Markdown 公式显示异常
+
+本 Skill 强制使用 `$...$` 表示行内公式，使用独占一行的 `$$` 表示块级公式，不使用 `\(...\)` 或 `\[...\]`。保存报告后可以手动检查：
+
+```powershell
+python scripts/validate_markdown.py path\to\report.md
+```
+
+出现 `Markdown validation passed` 才表示编码和数学定界符检查通过。
 
 ## 适用范围
 
