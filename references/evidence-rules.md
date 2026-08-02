@@ -25,6 +25,8 @@ Use `INFERRED` for reconstructed reasoning and mechanistic interpretation unless
 
 ## Mathematical explanation
 
+Follow [markdown-output.md](markdown-output.md) for Markdown-safe math delimiters and file encoding. Preserve the paper's mathematical meaning while adapting delimiters to the target renderer.
+
 For every important equation:
 
 1. State its purpose in one sentence.

@@ -75,6 +75,8 @@ Do not disguise module stacking, parameter scaling, or routine dataset transfer 
 
 Read [report-schema.md](references/report-schema.md) and follow all 12 sections. Keep the main line concise, but expand mathematical and experimental explanations when necessary for understanding. End with an evidence ledger and a short list of unresolved questions.
 
+Read [markdown-output.md](references/markdown-output.md) before emitting or saving Markdown. Use `$...$` for inline mathematics and standalone `$$` lines for display mathematics. Never use `\\(...\\)`, `\\[...\\]`, or bare `[` / `]` lines as math delimiters. Save `.md` files as UTF-8. When a report is written to disk, run `python scripts/validate_markdown.py <report.md>` and fix every reported error before delivery.
+
 Use these status labels throughout:
 
 - `EXPLICIT`: directly stated or shown in the paper.
@@ -91,4 +93,5 @@ Use these status labels throughout:
 - Explain at least one real example through the full pipeline.
 - Name the strongest alternative explanation for central experimental evidence.
 - Make the fragile assumption, reproduction target, counterexample, and follow-up falsifiable.
+- Verify Markdown encoding and math delimiters before delivering a saved report.
 - Report missing information plainly; never repair the paper by inventing details.
